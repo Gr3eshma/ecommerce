@@ -1,63 +1,80 @@
+/* Reset default margin and padding */
 body, h1, h2, p, label, input, button {
-    margin: 0;FRONT END WEB DEVELOPMENT CS1102-1 Lab Manual
-    padding: 0;
-    }
-    /* Global Styles */
-    body {
-        background-color: rgba(202, 126, 55, 0.349);
-        background-size: cover;
-        background-position: center;
-        font-family: Lucida Console, sans-serif;
-        line-height: 1.6;
-        font-size: larger;
-      }
+  margin: 0;
+  padding: 0;
+}
+
+/* Global Styles */
+body {
+  background-color: rgba(202, 126, 55, 0.349);
+  background-size: cover;
+  background-position: center;
+  font-family: Lucida Console, sans-serif;
+  line-height: 1.6;
+  font-size: larger;
+}
+
 html, body {
   height: 100%;
   margin: 0; /* Remove default margin */
 }
 
-      header {
-        text-align: center;
-        background-color: rgba(145, 72, 12);
-        background-position: left;
-        color: #8abcc4;
-        font-size: 1rem;
-      }
-    main {
-    padding: 2rem;
-    text-align: center;
-    }
-    footer {
-    text-align: center;
-    padding: 1rem 0;
-    background-color: rgba(145, 72, 12);;
-    color:  #8abcc4;
-    }
-    /* Forms */
-    .signup-form, .signin-form {
-    max-width: 300px;
-    margin: 0 auto;
-    }
-    label {
-    display: block;
-    margin-bottom: 5px;FRONT END WEB DEVELOPMENT CS1102-1 Lab Manual
-    }
-    input {
-    width: 100%;
-    padding: 8px;
-    margin-bottom: 10px;
-    border: 1px solid #ddd;
-    border-radius: 3px;
-    }
-    button {
-    display: inline-block;
-    padding: 8px 20px;
-    background-color: #333;
-    color: #fff;
-    border: none;
-    border-radius: 3px;
-    cursor: pointer;
-    }
-    button:hover {
-    background-color: #555;
-    }
+/* Header Styling */
+header {
+  text-align: center;
+  background-color: rgba(145, 72, 12);
+  background-position: left;
+  color: #8abcc4;
+  font-size: 1rem;
+}
+
+/* Main Content Styling */
+main {
+  padding: 2rem;
+  text-align: center;
+  padding-bottom: 50px; /* Ensure space for footer */
+}
+
+/* Footer Styling */
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background-color: rgba(145, 72, 12);
+  color: #8abcc4;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Form Styling */
+.signup-form, .signin-form {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+button {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
